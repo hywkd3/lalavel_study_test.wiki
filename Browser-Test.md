@@ -1,6 +1,4 @@
 
-## Browser TESTING
-
 ### 설치하기
 - JDK 나 Selenium 호환도 가능
 - 라라벨  Dusk 사용
