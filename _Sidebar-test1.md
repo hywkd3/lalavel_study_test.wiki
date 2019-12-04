@@ -1,10 +1,10 @@
-### [TEST](TESTING)	 
- [TESTING](TESTING)	 
+### [TEST](Testing)	 
+ [Testing](Testing)	 
 
- [HTTP TEST](HTTP-TESTING)
+ [HTTP Test](HTTP-Test)
 
- [CONSOLE TEST](CONSOLE-TEST)
+ [Console Test](Console-Test)
 
- [BROWER TEST](BROWSER-TEST)
+ [Browser Test](Browser-Test)
 
- [DATABASETEST](DATABASE-TEST)
+ [Database Test](Database-Test)
