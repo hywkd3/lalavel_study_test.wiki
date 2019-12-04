@@ -1,4 +1,3 @@
-
 ## HTTP TESTING
 
 - HTTP request-요청을 하고, 결과를 검사
@@ -8,6 +7,43 @@
 - dump, dumpHeaders
 	- 응답내용을 검사할 수 있음.
 
+- Basic Feature Test Example
+```
+<?php
+namespace Tests\Feature;
+
+use Tests\TestCase;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Foundation\Testing\WithoutMiddleware;
+
+class ExampleTest extends TestCase
+{
+	public function testBasicTest()
+	{
+		$response = $this->get('/');
+		$response->assertStatus(200);
+	}
+}
+```
+Json Http request Example
+```
+<?php
+class ExampleTest extends TestCase
+{
+
+public function testBasicExample()
+{
+	$response = $this->withHeaders([
+		'X-Header' => 'Value',
+	])->json('POST', '/user', ['name' => 'Sally']);
+
+	$response->assertStatus(201)
+			->assertJson([
+			'created' => true,
+		]);
+	}
+}
+```
 |   code                                     |          기능                   |
 |--------------------------------------------|---------------------------------|
 | $this->assertAuthenticated($guard = null); | 사용자가 인증되었는지 확인.        |
