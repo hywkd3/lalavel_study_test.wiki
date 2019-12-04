@@ -1,5 +1,5 @@
 
-## Console TESTING
+## Console TEST
 - 사용자 입력을 요구하는 콘솔 애플리케이션을 테스트하기위한 간단한 API를 제공
 ```
 Artisan::command('question', function () {
