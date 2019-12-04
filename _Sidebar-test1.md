@@ -1,7 +1,7 @@
 ### [TESTING](TESTING)	 
 ### [HTTP TESTING](HTTP-TESTING)
+ [HTTP EXAMPLE](HTTP-EXAMPLE)
 
-### test sidebar6
 ### test sidebar3
 
 ### test sidebar1
