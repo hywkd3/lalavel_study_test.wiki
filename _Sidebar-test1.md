@@ -1,4 +1,4 @@
-### [Quick start](Quick-start)	 
+### [Quick start](Home)	 
 ### test sidebar9
 
 ### test sidebar6
